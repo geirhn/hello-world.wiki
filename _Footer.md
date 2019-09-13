@@ -1,1 +1,0 @@
-More customer footer?
